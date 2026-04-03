@@ -1,0 +1,37 @@
+@track channel 6
+And with His stripes we are healed
+@track channel 7
+And with His stripes
+@track channel 6
+And with His stripes- we are heal-----ed
+we- are- heal-ed,
+and with His stripes- we are heal---ed,
+we are heal-ed
+@track channel 7
+and with His stripes- we are healed
+; Letter B (bar 25)
+@track channel 6
+and with His stripes we are heal-------ed,
+@track channel 7
+and with His stripes- we are healed-------------
+@track channel 6
+and with His stripes- we are heal-----------------ed
+@track channel 7
+and with His stripes we are heal-------ed
+; Letter D (bar 55)
+@track channel 6
+and with His stripes we are healed---------
+@track channel 7
+and with His stripes- we are heal--ed,
+@track channel 6
+we are heal--ed
+@track channel 7
+and with His stripes- we are healed-------
+; Let's track the tenors for a bit
+@track channel 8
+and with His stripes-- we are heal-------ed,
+; Letter F (bar 79)
+@track channel 6
+and with His stripes we are healed---
+@track channel 7
+and with His stripes- we are heal-------ed.
