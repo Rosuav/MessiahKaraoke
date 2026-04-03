@@ -1,0 +1,29 @@
+@track channel 6-9
+All we like sheep,
+all we like sheep have gone a-stray----------
+All we like sheep, all we like- sheep
+have gone a-stray----------
+; Letter A (bar 11)
+@track channel 6
+we have turn-{13}--ed ev-'ry one to his own way,
+@track channel 8
+ev-'ry one to his own way,-----
+all we like sheep have gone a-stray----------
+@track channel 6
+have gone a-stray----------
+; Letter B (bar 23)
+we have turn-ed, we have turn-{27}--ed
+ev-'ry one to his own way,--
+; Letter C (bar 29)
+to- his own way,
+@track channel 6-9
+; S/T/A/B singing the same words in sequence
+we have turned, we have turned,
+we have turned, we have turned,
+ev-'ry one to his own way,
+ev-'ry one to his own way,
+all we like sheep have gone a-stray,---
+have gone a-stray,--- have gone a-stray,----------
+have gone a-stray,----------
+; Letter D (bar 41)
+we have turned
