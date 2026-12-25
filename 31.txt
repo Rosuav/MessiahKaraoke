@@ -1,0 +1,5 @@
+; This is supposed to be a tenor recit, but the MIDI
+; file seems to place it on the soprano channel.
+@track channel 6
+He was cut off out of the land of the liv-ing:
+for the trans-gres-sion of Thy peo-ple was he strick-en.
