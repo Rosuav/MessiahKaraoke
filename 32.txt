@@ -1,0 +1,17 @@
+; This is supposed to be a tenor air, but the MIDI
+; file seems to place it on the soprano channel.
+@track channel 6
+But Thou didst- not- leave His soul in------ hell,
+but Thou didst- not-- leave His soul in- hell,
+nor didst- Thou suf-fer, nor didst Thou suf--fer
+Thy Ho--ly- One to- see----------- cor-rup-tion.
+; Letter B (bar 15)
+But Thou didst- not- leave His soul in------- hell,
+Thou didst not------- leave, Thou didst not------- leave
+His- soul----------- in Hell, nor didst- Thou- suf--fer
+Thy Ho-ly- One to- see cor-rup-tion.
+; Letter C (bar 28)
+nor didst- Thou suf--fer, nor didst- Thou suf--fer
+Thy Ho--ly- One to see cor--rup-tion,
+nor didst Thou suf-fer, nor didst Thou suf-fer
+Thy Ho--ly- One, Thy Ho--ly- One to see----------- cor-rup-tion.
