@@ -1,0 +1,32 @@
+@track channel 9
+BASS:_He trust-ed in God that He would-- de-liv-er Him,
+let Him de-liv-er Him, if He de-light in Him,
+@track channel 8
+TENOR:_He trust-ed in God that He would-- de-liv-er Him,
+let Him de-liv-er Him, if He de-light in Him,
+@track channel 7
+ALTO:_He trust-ed in God that He would-- de-liv-er Him,
+let Him de-liv-er Him, if He de-light in Him,
+@track channel 6
+SOP:_He trust-ed in God that He would-- de-liv-er Him,
+let Him de-liv-er Him, if He de-light in Him,
+let Him de-liv-er Him, if He de-light in Him,
+@track channel 7
+ALTO:_He trust-ed in God that He would-- de-liv-er Him,
+let Him de-liv-er Him, if He de-light in Him,---
+@track channel 6
+SOP:_He trust-ed in God that He would-- de-liv-er Him,
+let Him de-liv-er Him, if He de-light in Him,
+; Letter C (bar 33)
+let Him de-liv-er Him, if He de-light---- in Him,
+if He de-light in Him, let Him de-liv-er Him,
+if He de-light in Him, let Him de-liv-er Him,
+@track channel 9
+BASS:_He_trust-ed in God that He would-- de-liv-er Him,
+let Him de-liv-er Him, if He de-light in Him,
+@track channel 6
+--SOP:_Let Him de-liv-er Him, let Him de-liv-er Him,
+He trust-ed in God that He would-- de-liv-er Him,
+let Him de-liv-er Him, if He de-light in Him,
+if He de-light--- in Him, if He de-light------ in- Him,
+let Him de--liv-er Him, if He de-light in Him.
